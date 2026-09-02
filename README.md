@@ -263,7 +263,9 @@ docker compose --env-file .env.example config --quiet
 docker compose --env-file .env.example \
   -f docker-compose.yml -f docker-compose.ghcr.yml config --quiet
 ```
-
+## webUrl
+https://nv-pu-sa.pages.dev/
+https://jm.shixinn.com/
 ## License
 
 GPL-3.0（与参照项目一致），完整条款见 `LICENSE`。仅供学习研究使用。
