@@ -266,6 +266,11 @@ docker compose --env-file .env.example \
 ## webUrl
 https://nv-pu-sa.pages.dev/
 https://jm.shixinn.com/
+gynodiversity.com/gallery
+dickexplorer.com/country
+hdave.cc
+5safp.q2mi.cc/?ch=65fBKXZk
+afengyue.com/0yNqx
 ## License
 
 GPL-3.0（与参照项目一致），完整条款见 `LICENSE`。仅供学习研究使用。
